@@ -1,0 +1,24 @@
+name: baseline
+train_dir: data/train
+output_dir: runs
+num_classes: 200
+seed: 42
+image_size: 96
+batch_size: 16
+epochs: 15
+learning_rate: 0.001
+weight_decay: 0.0001
+momentum: 0.0
+optimizer: adamw
+scheduler: plateau
+scheduler_factor: 0.5
+scheduler_patience: 2
+dropout: 0.4
+augment: true
+num_workers: 0
+cpu_threads: 4
+device: cpu
+internal_val_fraction: 0.15
+train_per_class: 0
+deterministic: true
+

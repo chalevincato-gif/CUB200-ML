@@ -1,0 +1,8 @@
+name: pilot-adamw
+optimizer: adamw
+learning_rate: 0.001
+weight_decay: 0.0001
+momentum: 0
+epochs: 2
+train_per_class: 2
+

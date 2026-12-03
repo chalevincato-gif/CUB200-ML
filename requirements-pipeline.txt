@@ -1,0 +1,4 @@
+-r requirements.txt
+PyYAML==6.0.4
+mlflow==3.18.0
+python-dateutil==2.9.0.post0
