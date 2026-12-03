@@ -44,6 +44,3 @@ Official macro precision, recall and F1 were 17.929%, 17.567% and 14.890%. The o
 - The fixed 96 × 96 CPU configuration trades input detail for runtime. The official classes have five or six examples each, so per-class estimates are sensitive to individual predictions.
 - Fingerprints, manifests and exact byte overlap checks support reproducibility and split isolation. Byte matching alone cannot exclude every transformed near-duplicate. The current source matches the frozen source record, while saved run artifacts do not independently contain a launch-time source digest or console journal.
 
-## Historical coursework results
-
-The original coursework artifacts and reports remain a separate record. The ten-class SVM used 384-dimensional features and had 56/57 correct for both kernels (98.25%). The original 200-class CNN used AdamW and obtained 216/1,191 (18.14%) at 15 epochs and 361/1,191 (30.31%) in the extended experiment. The extension restarted optimizer moments and RNGs. It therefore represents a different training procedure from the frozen 15-epoch Adam run. These historical results do not establish a controlled optimizer comparison.
